@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Playwrite+DK+Uloopet+Guides&display=swap');;
+
+* {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+body {
+    font-optical-sizing: auto;
+}
+
+#archit{
+    margin: 20px;
+    padding: 3% 8%;
+    border: 2px solid #000;
+    text-align: left;
+}
+
+.section-container {
+    margin: 2rem 0;
+}
+
+.color-green {
+    color: #2f9e44;
+}
+
+.color-blue {
+    color: #1971c2;
+}
+.section-container{
+
+    color: brown;
+}
+.sec{
+    color:black
+}
